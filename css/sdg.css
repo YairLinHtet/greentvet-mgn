@@ -1,8 +1,7 @@
 .sdg {
-  padding: 3rem 0.2rem 3rem 4rem;
+  padding: 2rem 10%;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
   align-items: flex-start;
   gap: 1rem;
 }
@@ -27,7 +26,7 @@
   text-align: center;
   display: flex;
   flex-direction: column;
-  gap: 3rem;
+  gap: 2rem;
 }
 .sdg-goals .sdg-goals-cards {
   display: flex;
@@ -55,23 +54,24 @@
   border-radius: 1rem;
 }
 .sdg-aims {
-  padding: 6rem 0;
+  padding: 1rem 0;
   text-align: center;
   display: flex;
   flex-direction: column;
-  gap: 4rem;
+  gap: 2rem;
 }
 .sdg-aims-cards {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 2rem;
-  padding: 2rem;
+  gap: 1rem;
+  padding: 1rem;
 }
 .card {
-  padding: 2rem;
+  padding: 1.5rem;
   background-color: yellowgreen;
+  border: 2px solid gray;
   border-radius: 0.5rem;
   font-weight: 600;
   cursor: pointer;
@@ -83,4 +83,10 @@
 }
 .sdg-aims-title {
   font-size: clamp(1.2rem, 0.937rem + 1.404vw, 2.2rem);
+}
+
+@media screen and (max-width: 600px) {
+  .sdg {
+    padding: 2rem 1rem;
+  }
 }

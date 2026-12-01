@@ -193,13 +193,13 @@ hr {
 }
 .card .name {
   font-weight: 600;
-  font-size: clamp(0.55rem, 0.432rem + 0.632vw, 1rem);
+  font-size: clamp(1rem, 0.943rem + 0.286vw, 1.2rem);
   text-align: center;
   margin: 0.5rem 0 0.5rem;
 }
 
 .card .major {
-  font-size: clamp(0.44rem, 0.372rem + 0.365vw, 0.7rem);
+  font-size: clamp(0.8rem, 0.743rem + 0.286vw, 1rem);
 }
 
 @media screen and (max-width: 900px) {

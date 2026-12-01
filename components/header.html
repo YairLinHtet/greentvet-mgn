@@ -1,0 +1,80 @@
+<nav id="site-header" class="navbar" aria-label="Primary navigation">
+  <div class="logo">
+    <a href="/index.html">
+      <img
+        class="logoimg"
+        src="/assets/images/Green TVET Title log.png"
+        alt="GreenTVET"
+      />
+    </a>
+  </div>
+
+  <button
+    type="button"
+    class="menu-toggle"
+    aria-label="Open menu"
+    aria-expanded="false"
+  >
+    <img
+      class="menu-button"
+      src="/assets/icons/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"
+      alt=""
+    />
+  </button>
+
+  <ul class="nav-menu" id="navMenu">
+    <li class="nav-close close-btn">
+      <button type="button" class="close-btn" aria-label="Close menu">
+        <img
+          class="close-img"
+          src="/assets/icons/cancel_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"
+          alt=""
+        />
+      </button>
+    </li>
+
+    <li>
+      <a class="nav-links" data-translate="nav_home" href="/index.html">Home</a>
+    </li>
+
+    <li class="campaign has-dropdown">
+      <button type="button" class="nav-links cam-choose" aria-expanded="false">
+        <span data-translate="nav_campaign">Campaign</span>
+        <i class="fa-solid fa-caret-down"></i>
+      </button>
+      <ul class="cam-dropdown">
+        <li><a href="/pages/weekend.html">Weekend Action</a></li>
+        <li><a href="/pages/departments/it.html">IT</a></li>
+        <li><a href="/pages/departments/civil.html">Civil</a></li>
+        <li><a href="/pages/departments/mech.html">Mechanical</a></li>
+        <li><a href="/pages/departments/ec.html">Electronics</a></li>
+        <li><a href="/pages/departments/ep.html">Electrical</a></li>
+      </ul>
+    </li>
+
+    <li>
+      <a class="nav-links" data-translate="nav_about" href="/pages/about.html"
+        >About</a
+      >
+    </li>
+    <li>
+      <a
+        class="nav-links"
+        data-translate="nav_contact"
+        href="/pages/contact.html"
+        >Contact</a
+      >
+    </li>
+
+    <li class="dropdown has-dropdown">
+      <button type="button" class="nav-links lang-option" aria-expanded="false">
+        <span data-translate="nav_language">Language</span>
+        <i class="fa-solid fa-language"></i>
+      </button>
+      <ul class="lang-dropdown">
+        <li><a href="#" class="lang-link" data-lang="en">English</a></li>
+        <li><a href="#" class="lang-link" data-lang="my">မြန်မာ</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>

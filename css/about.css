@@ -47,38 +47,8 @@
   color: #000;
 }
 
-#slide-1 {
-  width: 100%;
-  height: 90vh;
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  background-image: linear-gradient(rgba(16, 43, 2, 0.538), rgba(2, 45, 23, 0.63)),
-    url(../images/aboutpage.jpg);
-  color: #ffffff;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-#slide-2 {
-  width: 100%;
-  height: 90vh;
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  background-image: linear-gradient(rgba(4, 52, 23, 0.7), rgba(2, 51, 31, 0.7)),
-    url(../images/green\ skill.jpg);
-  color: #ffffff;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
+#slide-1,
+#slide-2,
 #slide-3 {
   width: 100%;
   height: 90vh;
@@ -87,12 +57,26 @@
   text-align: center;
   justify-content: center;
   align-items: center;
-  background-image: linear-gradient(rgba(49, 45, 3, 0.7), rgba(12, 44, 25, 0.578)),
-    url(../images/webdesign.webp);
+  background-image:
+    linear-gradient(rgba(16, 43, 2, 0.538), rgba(2, 45, 23, 0.63)),
+    url(/assets/images/aboutpage.jpg);
   color: #ffffff;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  padding: 1rem 10%;
+}
+
+#slide-2 {
+  background-image:
+    linear-gradient(rgba(4, 52, 23, 0.7), rgba(2, 51, 31, 0.7)),
+    url(/assets/images/green\ skill.jpg);
+}
+
+#slide-3 {
+  background-image:
+    linear-gradient(rgba(49, 45, 3, 0.7), rgba(12, 44, 25, 0.578)),
+    url(/assets/images/webdesign.webp);
 }
 .heading {
   margin-bottom: 20px;
@@ -105,4 +89,12 @@
 
 .meethead {
   margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 600px) {
+  #slide-1,
+  #slide-2,
+  #slide-3 {
+    padding: 0.5rem 0.5rem;
+  }
 }
