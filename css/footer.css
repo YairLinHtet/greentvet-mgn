@@ -1,7 +1,11 @@
+footer {
+  padding: 1rem 0;
+}
+
 .footer-contents {
   display: flex;
   justify-content: space-between;
-  padding: 0.5% 12%;
+  padding: 1% 12%;
   align-items: center;
   background-color: rgb(16, 60, 31);
   color: rgb(142, 217, 104);
@@ -42,4 +46,10 @@ footer img {
   font-size: clamp(0.5rem, 0.34rem + 0.684vw, 0.75rem);
   margin: 0.5%;
   text-align: center;
+}
+@media screen and (max-width: 480px) {
+  .footer-contents {
+    flex-direction: column;
+    gap: 1rem;
+  }
 }
